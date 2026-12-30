@@ -37,7 +37,7 @@
 ### 🗄️ Database & ORM
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma" />
+    <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis" />
   </a>
 </p>
 
