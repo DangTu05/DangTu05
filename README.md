@@ -63,9 +63,6 @@
     <img src="https://skillicons.dev/icons?i=gmail" />
   </a>
   &nbsp;
-  <a href="https://github.com/yourusername">
-    <img src="https://skillicons.dev/icons?i=github" />
-  </a>
 </p>
 
 ---
